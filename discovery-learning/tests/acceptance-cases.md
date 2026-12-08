@@ -24,5 +24,12 @@ execution_status: not_run
 | T17 | Platform marketing page lists widgets | Feature documented; not silently marked tested |
 | T18 | Course developer proposes merge | PR and test evidence; actual merge only with owner approval |
 
+| T19 | First question before interaction | No selected, checked, highlighted or recommended option; no answer-specific feedback |
+| T20 | Select B then advance | B selected only by explicit action; next question starts unanswered with old feedback cleared |
+| T21 | Scenario presents three or more perspectives | One equally presented choice per perspective, each with corresponding explanation |
+| T22 | Continue without answering | Neutral explanation, no recorded choice |
+| T23 | Standalone course file read without other files | Mandatory neutral controls contract included and enforced, or text fallback |
+
 ## Evaluating the generated course
 Keep target platform and model, exact sample input, observed result, human judgment, date and evidence links. Do not claim execution before tests have actually run. Evaluate educational retention and completion independently; interactive features alone do not prove improved learning.
+

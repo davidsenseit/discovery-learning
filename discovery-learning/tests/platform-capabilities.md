@@ -22,4 +22,9 @@ execution_status: not_run
 | P15 | Runtime attempts to import skill repository | Reject dependency and replace with bundled instructions |
 | P16 | Learner's domain requires competency gate | Preserve gate despite generic non-blocking design |
 
+| P17 | New rich question, before input | Empty initial answer state; no default radio, checked option or active styling |
+| P18 | Widget requires a default selection | Use unselected text alternatives instead; no auto-answer |
+| P19 | Answer then navigate to later question | Previous choice and feedback cleared; next question entirely unselected |
+
 Document actual runs with platform, client, plan when known, date, prompt, outputs, pass/fail and limitations. These are **test designs** until executed.
+

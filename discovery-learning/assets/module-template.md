@@ -13,14 +13,18 @@ visual_fallback: [equivalent descriptive text / table]
 [Brief realistic context, fictional details explicitly distinguished.]
 
 ## First exploration
+[Render every alternative without any preselection or visual emphasis. Start with no answer; reset for each question. Offer as many choices as the scenario presents. If widgets force a default, use plain text.]
 A – [Meaningful path]
 B – [Meaningful path]
+[Add C, D, etc. when applicable, with matching explanations.]
 
 ## Explanation for A
 [Grounded consequences.]
 
 ## Explanation for B
 [Grounded alternate emphasis; same mandatory coverage.]
+
+[Include an explanation for every additional option. Reveal answer-specific feedback only after explicit selection; continue without selection gives a neutral explanation.]
 
 ## Must be covered regardless of path
 [Objective-linked definitions, risks, exceptions, relevant alternative perspectives.]
@@ -42,3 +46,4 @@ B – [Meaningful path]
 
 ## Transition
 [Link to next concept/module.]
+
