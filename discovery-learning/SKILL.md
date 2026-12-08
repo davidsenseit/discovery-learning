@@ -3,7 +3,7 @@ name: discovery-learning
 description: Develop and review self-contained AI-guided courses in their own GitHub repositories, using discovery-led pedagogy, memory reinforcement, visual learning and verification of target AI-platform capabilities. Use when planning, building, adapting or auditing an educational repository.
 license: Apache-2.0
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
   status: draft
 ---
 
@@ -29,13 +29,14 @@ Read [learning model](references/learning-model.md), [interaction patterns](refe
 - Insert optional retrieval opportunities when earlier knowledge becomes necessary. Distinguish recognition from recall and transfer.
 - For each objective, decide whether text, a flowchart, illustration, graph, animated sequence or interactive model materially improves understanding. Include meaningful accessibility descriptions and verified data.
 - Specify **platform-neutral interaction intent** and **at least one text-only equivalent**. Keep all mandatory learning insights and assessments reachable without widgets.
+- **Mandatory neutral answer controls:** export the unanswered initial-state rule from [interaction patterns](references/interaction-patterns.md) into every standalone learner-facing runtime entrypoint and course template, not just developer documentation. Never preselect, check or highlight a choice; reset for each new question, and use plain text if the renderer cannot guarantee an empty state.
 - Generate or update the course's own AGENTS, onboarding, pedagogical files, knowledge, activities, glossary, fact status, tests, and capability snapshot. Record the skill version used.
 
 ## REVIEW — quality and portability
-Check alignment of objectives, content, visuals, activities, answers and callbacks; inspect risk of cognitive overload, false understanding, hallucinated images or model-dependent controls. Run [acceptance tests](tests/acceptance-cases.md) and [platform tests](tests/platform-capabilities.md), reporting **executed** separately from **planned**. Document fact checks and numerical verification independently.
+Check that initial and subsequent questions have no selected option, that feedback follows an explicit answer or neutral continuation, and that the number of choices matches the presented perspectives. Check alignment of objectives, content, visuals, activities, answers and callbacks; inspect risk of cognitive overload, false understanding, hallucinated images or model-dependent controls. Run [acceptance tests](tests/acceptance-cases.md) and [platform tests](tests/platform-capabilities.md), reporting **executed** separately from **planned**. Document fact checks and numerical verification independently.
 
 ## Course runtime design (what the skill exports, not an installation requirement)
-The standalone course should give a short welcome and start its first module if material is available. Use low-friction A/B/continue interaction, factual explanations, selective graphics and natural callbacks. Runtime may check currently exposed features without a lengthy browsing detour. Never assert support merely from a platform name. Honor safety-specific practical assessment gates; never claim mastery from silence or one guess.
+The standalone course should give a short welcome and start its first module if material is available. Use low-friction A/B/C/…/continue interaction with no preselected option, factual explanations, selective graphics and natural callbacks. Runtime may check currently exposed features without a lengthy browsing detour. Never assert support merely from a platform name. Honor safety-specific practical assessment gates; never claim mastery from silence or one guess.
 
 ## Restrictions
 - Never invent current tool support, learning outcomes, financial results or safety rules.
