@@ -2,7 +2,7 @@
 
 An open Agent Skill for **developing and reviewing independent, AI-guided courses**, combining narrative discovery, meaningful memory reinforcement and purposeful visual learning.
 
-**Version:** 0.2.1 (proposed, draft). **License:** Apache-2.0.
+**Version:** 0.3.0 (proposed, draft). **License:** Apache-2.0.
 
 ## Architecture
 One GitHub repository per course. Discovery Learning acts as a **development and quality-assurance skill**, not as a dependency that learners must install.
@@ -23,6 +23,13 @@ A documented capability is not proof it is enabled. Project-time verification an
 
 ## Neutral answer controls
 Every learner-facing question starts unanswered. Choices are equally presented, reset between questions, and replaced by text alternatives if a widget cannot guarantee an empty initial state. All meaningful scenario perspectives must have a corresponding choice.
+
+## Version 0.3.0
+- Sufficient orientation and prerequisite mapping, adaptive scaffolding, staged discovery, varied activities and coherent narrative.
+- Evidence-aware visualizations and fair, non-directive comparisons.
+- Consistency checks for standalone course files, independent verification dimensions, and continuous improvement from real course feedback.
+
+See [quality and improvement](discovery-learning/references/quality-and-improvement.md), [evidence and neutrality](discovery-learning/references/evidence-and-neutrality.md) and [version history](CHANGELOG.md).
 
 ## Development state
 The skill's instructional design has not been empirically validated. All example projects, capability profiles and tests are draft until checked. Safety-critical courses may require actual competency gates and supervised practice.
