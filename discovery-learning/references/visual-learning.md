@@ -15,6 +15,16 @@ Start with **the learning objective and cognitive task**, not the available tool
 | Spatial orientation | Map or spatial diagram | Reliable locators, distances and directions |
 | Concept memory callback | Previously introduced, simplified relationship diagram | Keep consistent terminology; vary applied scenario |
 
+## Match the representation to the evidence
+| Evidence basis | Appropriate representation |
+|---|---|
+| Verified observed data | Quantitative plot with provenance, units, time span, limitations and uncertainty |
+| Verified mathematical relationship | Model or worked comparison within stated assumptions and valid bounds |
+| Hypothetical inputs | Explicitly labeled hypothetical example, with checked calculations; no empirical or predictive claim |
+| Qualitative relationship or insufficient numeric evidence | Concept/process diagram, event sequence, comparison table or qualitative scenario; no fabricated curve, scale, magnitude, break-even or ranking |
+
+Before choosing a chart, identify the claim it will imply. Do not invent numbers merely to explain a qualitative benefit or trade-off; use hypothetical quantitative examples only when a numerical mechanism is itself the learning goal or the user explicitly requests a scenario. Mark hypothetical or schematic status inside the visual and adjacent text. Do not present an illustrative timeline as a prediction or a schematic position as measured data. For comparisons use comparable units, conditions and scope, no loaded styling, and explicitly state what cannot be concluded.
+
 ## Visual cognitive-load rules
 - No decorative image quotas. If a picture adds no instructional information, omit it.
 - Reveal complex systems progressively, using one relevant relationship at a time.

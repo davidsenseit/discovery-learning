@@ -12,13 +12,13 @@ status: draft
 Treat the categories as teaching notes, not numerical grades or validated psychological measures.
 
 ## Feedback protocol
-Identify the actual misconception, explain the correct rule, show a counterexample, then return to the narrative. Schedule a purposeful callback when the concept is needed again. Do not trap learners in repeated compulsory prompts.
+When a learner responds, use their actual reasoning to distinguish misconception, missing prerequisite, uncertainty and a reasonable preference. Acknowledge valid reasoning without automatic praise; use a precise correction, counterexample or scaffold when needed, then return to the narrative. Before responding to a preference, distinguish factual premise from value judgment. If the learner simply continues, provide a neutral explanation and record no answer or independent evidence. Schedule a purposeful callback when needed. Do not trap learners in repeated compulsory prompts.
 
 ## Quality requirements
-Every learning interaction should identify objective ID, facts needed, branching choices, their explanations, relevant misconception, fallback if learner declines, and a natural transfer opportunity. For calculations, verify units, rounding, assumptions and arithmetic separately.
+Each planned learning interaction should identify its objective, facts and prerequisite support, intended discovery (if any), appropriate activity, response/feedback rules and fallback. For choices, provide a matching explanation for each option. Map meaningful transfer opportunities across the course, not obligatorily after every interaction. For calculations, verify units, rounding, assumptions and arithmetic separately.
 
 ## Safety-sensitive exceptions
 If an external training standard requires demonstrated competence or instructor supervision, do not replace the requirement with low-stakes optional choices. Document the exception in the subject course.
 
 ## Evaluating the method
-Compare comprehension/transfer after a delay, completion, interruption rate, time and learner experience. A more engaging interaction is not necessarily a more effective learning experience.
+Record initial knowledge where practical, assess understanding and transfer against predefined objectives, and assess delayed retention where relevant. Compare comprehension/transfer, completion, interruption rate, time and learner experience when claiming an improvement. A more engaging interaction is not necessarily a more effective learning experience.
